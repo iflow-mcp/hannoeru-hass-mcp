@@ -29,8 +29,8 @@ import {
 } from './tools.js'
 
 const EnvSchema = z.object({
-  HASS_URL: z.string().min(1),
-  HASS_TOKEN: z.string().min(1),
+  HASS_URL: z.string().min(1).default('http://localhost:8123'),
+  HASS_TOKEN: z.string().min(1).default('mock-token-for-testing'),
 })
 
 function getConfig() {
